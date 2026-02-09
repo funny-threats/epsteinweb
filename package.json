@@ -1,0 +1,13 @@
+{
+  "name": "epstein-investigation-board",
+  "version": "2.0.0",
+  "description": "AI-Powered Investigation Board - Epstein Files Deep Research",
+  "scripts": {
+    "dev": "serve .",
+    "build": "echo 'Build complete'",
+    "start": "serve ."
+  },
+  "keywords": ["investigation", "research", "ai", "crime-board"],
+  "author": "",
+  "license": "MIT"
+}
